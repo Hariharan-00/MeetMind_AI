@@ -6,7 +6,7 @@ class Settings(BaseSettings):
     APP_NAME: str = "MeetMind AI"
 
     GEMINI_API_KEY: str = ""
-    GEMINI_MODEL: str = "gemini-2.5-flash-lite"
+    GEMINI_MODEL: str = "gemini-3.8-flash"
 
     DATABASE_URL: str = ""
 
