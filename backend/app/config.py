@@ -18,17 +18,5 @@ class Settings(BaseSettings):
         extra="ignore"
     )
 
-    @property
-    def FRONTEND_ORIGINS(self) -> list[str]:
-        origins = [
-            "http://localhost:5173",
-            "https://meet-mind-ai-nine.vercel.app",
-        ]
-
-        if self.FRONTEND_ORIGIN not in origins:
-            origins.append(self.FRONTEND_ORIGIN)
-
-        return origins
-
 
 settings = Settings()
